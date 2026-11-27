@@ -70,9 +70,7 @@ This repository tracks notable **SaaS/Commercial platforms** and **open-source p
 
 ## 📊 Sector Overview & Market Dynamics
 
-
-
-The global Generative AI Music, Audio Synthesis & Creator Soundtracking market is valued at approximately **$3.8B–$5.4B+ in 2026**, expanding at a ~30%–38% CAGR propelled by full-song vocal synthesis, game/video dynamic soundtracking, and DAW-integrated AI co-pilots. The consumer SaaS layer exhibits **strong consolidation** around breakout vocal-song leaders (Suno AI, Udio) and royalty-free B2B licensing platforms (Soundraw, Beatoven.ai, Mubert), while the **open-weight audio diffusion, vocal-song foundation model, and stem-separation ecosystems are rapidly advancing via open-source releases** (`YuE`, `ACE-Step`, `DiffRhythm`, `Meta AudioCraft`, `Stable Audio Open`, `Demucs`).
+The global Generative AI Music, Audio Synthesis & Creator Soundtracking market is estimated at approximately **$3.8B–$5.4B in 2026** (expanding at a ~32%–38% CAGR toward $15B+ by 2032). The sector is **moderately concentrated** at the top tier around breakout text-to-song consumer platforms (notably Suno AI and Udio capturing significant market share in consumer music generation), yet remains **highly fragmented across B2B creator verticals** (royalty-free video soundtracking, adaptive game audio, stem separation, and API-driven generation) where specialized competitors like Soundraw, Beatoven.ai, Mubert, and AIVA compete alongside a fast-evolving open-weight ecosystem.
 
 
 
